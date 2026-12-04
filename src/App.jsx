@@ -2,7 +2,7 @@ import React, { useState, useEffect, Suspense } from "react";
 import { BrowserRouter as Router, Route, Routes, useLocation, Navigate } from "react-router-dom";
 import "./App.css";
 import Header from "./componets/Header/Header";
-import Footer from "./componets/Header/footer/Footer";
+import Footer from "./componets/Footer/Footer";
 import Loading from "./pages/loading/Loading";
 import { AuthProvider } from "./context/AuthContext";
 import { DataProvider, useData } from "./context/DataContext";
